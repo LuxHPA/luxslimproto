@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LuxHPA.SlimProto/LuxHPA.SlimProto.csproj" />
+  <Project Path="LuxHPA.SlimProto.Tests/LuxHPA.SlimProto.Tests.csproj" />
+</Solution>
