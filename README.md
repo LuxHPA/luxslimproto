@@ -1,10 +1,10 @@
 # LuxSlimProto
 
-The SlimProto codec of [LuxHPA](https://luxhpa.github.io): it decodes the frames a music server
+The SlimProto codec of [Lux High Precision Audio](https://luxhpa.github.io): it decodes the frames a music server
 sends to a Squeezebox-family player and encodes the frames the player sends back. LuxDSP uses it
-to connect each LuxHPA player to LMS, or to Roon through its Squeezebox support.
+to connect each Lux player to LMS, or to Roon through its Squeezebox support.
 
-To download, install and use LuxHPA, see [luxhpa.github.io](https://luxhpa.github.io).
+To download, install and use Lux, see [luxhpa.github.io](https://luxhpa.github.io).
 
 ## Build
 
