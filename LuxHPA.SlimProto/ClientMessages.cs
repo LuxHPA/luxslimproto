@@ -68,7 +68,7 @@ public readonly ref struct Stat
     public required byte NumCrlf { get; init; }
 
     /// <summary>
-    /// MAS initialization flag; squeezelite-R2 sends zero
+    /// MAS initialization flag; squeezelite-R2 sends zero, LuxDSP one
     /// </summary>
     public required byte MasInitialized { get; init; }
 
